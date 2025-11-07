@@ -1,0 +1,24 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		productRefGroup = Products;
+	};
+	buildConfigurationList = BuildConfigurationList;
+	compatibilityVersion = "Xcode 14.0";
+	developmentRegion = en;
+	hasScannedForEncodings = 0;
+	knownRegions = (
+		en,
+		Base,
+	);
+	productRefGroup = Products;
+	projectDirPath = "";
+	projectRoot = "";
+	targets = (
+		LanguageTracker,
+	);
+}
