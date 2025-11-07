@@ -141,21 +141,31 @@ Characters react to your activity:
 4. Set your first goal
 5. Add journal entries to track your thoughts
 
-## 🎯 Roadmap
+## ✅ Enhanced Features (v1.5)
 
-### Upcoming Features
-- [ ] **iCloud Sync**: Seamlessly sync across all Apple devices
-- [ ] **Widgets**: Home screen widgets showing daily progress
+The following advanced features have been fully implemented:
+
+- [x] **Home Screen Widgets**: 3 sizes showing daily progress, streaks, and stats
+- [x] **Achievement System**: 25+ achievements across 5 categories with unlock animations
+- [x] **Smart Notifications**: Daily reminders, streak warnings, goal milestones
+- [x] **Calendar Heatmap**: GitHub-style visualization of your study activity
+- [x] **Data Export**: Export to CSV, PDF, or JSON formats
+- [x] **Onboarding Flow**: Beautiful welcome experience for new users
+- [x] **Comprehensive Settings**: Full control over app preferences
+- [x] **App Blocking**: Focus mode with Screen Time API integration (iOS 16+)
+- [x] **iCloud Sync**: Configure cloud synchronization across devices
+
+See [ENHANCEMENTS.md](ENHANCEMENTS.md) for detailed documentation of all new features.
+
+## 🎯 Future Roadmap (v2.0)
+
 - [ ] **Apple Watch**: Quick session logging from your wrist
-- [ ] **Actual App Blocking**: Integration with Screen Time API
 - [ ] **Vocabulary Tracking**: Built-in flashcard system
-- [ ] **Leaderboards**: Compete with friends (optional)
-- [ ] **Achievement System**: Unlock badges and rewards
+- [ ] **Social Features**: Connect with fellow learners (optional)
 - [ ] **Dark Mode Mascots**: Special night-time character variants
 - [ ] **Audio Recording**: Practice speaking and listen back
 - [ ] **Calendar Integration**: Block out study time
-- [ ] **Notification Reminders**: Smart study reminders
-- [ ] **Export Data**: CSV/PDF reports of your progress
+- [ ] **Siri Shortcuts**: Voice commands to start sessions
 - [ ] **Multiple Mascot Outfits**: Seasonal and K-pop inspired looks
 
 ### Premium Features (Potential)

@@ -10,15 +10,27 @@ import SwiftUI
 struct ContentView: View {
     @State private var timerViewModel = TimerViewModel()
     @State private var selectedTab: Tab = .dashboard
+    @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
 
     enum Tab {
         case dashboard
         case focus
         case logger
-        case stats
+        case achievements
+        case settings
     }
 
     var body: some View {
+        Group {
+            if hasCompletedOnboarding {
+                mainTabView
+            } else {
+                OnboardingView(isOnboardingComplete: $hasCompletedOnboarding)
+            }
+        }
+    }
+
+    var mainTabView: some View {
         TabView(selection: $selectedTab) {
             // Dashboard
             LanguageListView()
@@ -41,12 +53,19 @@ struct ContentView: View {
                 }
                 .tag(Tab.logger)
 
-            // Stats & Analytics
-            StatsView()
+            // Achievements
+            AchievementsView()
                 .tabItem {
-                    Label("Stats", systemImage: "chart.bar.fill")
+                    Label("Achievements", systemImage: "trophy.fill")
                 }
-                .tag(Tab.stats)
+                .tag(Tab.achievements)
+
+            // Settings
+            SettingsView()
+                .tabItem {
+                    Label("Settings", systemImage: "gear")
+                }
+                .tag(Tab.settings)
         }
         .tint(.blue)
     }

@@ -166,6 +166,15 @@ struct OverviewTab: View {
                 }
                 .padding(.horizontal)
             }
+
+            // Calendar Heatmap
+            if let sessions = language.sessions {
+                CalendarHeatmapView(sessions: sessions, color: language.accentColor)
+                    .padding()
+                    .background(Color(.systemGray6))
+                    .cornerRadius(12)
+                    .padding(.horizontal)
+            }
         }
     }
 }
